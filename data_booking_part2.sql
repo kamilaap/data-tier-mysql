@@ -1,4 +1,4 @@
-USE db_booking_lapangan;
+USE boogor_db;
 SET autocommit = 0; SET unique_checks = 0; SET foreign_key_checks = 0;
 
 INSERT INTO booking (kode_booking, id_pelanggan, id_lapangan, id_admin, id_status, tanggal_booking, tanggal_main, jam_mulai, jam_selesai, durasi, harga_per_jam, total_harga, waktu_pembatalan, alasan_pembatalan, catatan) VALUES

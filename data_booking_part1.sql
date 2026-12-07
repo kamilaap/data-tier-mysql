@@ -1,4 +1,4 @@
-USE db_booking_lapangan;
+USE boogor_db;
 SET autocommit = 0; SET unique_checks = 0; SET foreign_key_checks = 0;
 
 INSERT INTO user (id_role, nama, email, no_hp, password) VALUES
