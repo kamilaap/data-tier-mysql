@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 07, 2026 at 02:49 AM
+-- Generation Time: Dec 23, 2026 at 07:21 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -269,6 +269,14 @@ CREATE TABLE `user` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
+-- Dumping data for table `user`
+--
+
+INSERT INTO `user` (`id`, `id_role`, `nama`, `email`, `no_hp`, `password`, `created_at`) VALUES
+(1, 1, 'Admin Utama', 'admin1@sportcenter.com', '081200000001', '$2y$12$CuvxoVU3qJbFF3XpLuOT/eLW9VvurG1XnEWLNBnUsbAh5n3viRi2u', '2026-12-23 06:03:01'),
+(2, 1, 'Admin Operasional', 'admin2@sportcenter.com', '081200000002', '$2y$12$CuvxoVU3qJbFF3XpLuOT/eLW9VvurG1XnEWLNBnUsbAh5n3viRi2u', '2026-12-23 06:03:01');
+
+--
 -- Indexes for dumped tables
 --
 
@@ -433,7 +441,7 @@ ALTER TABLE `status_pembayaran`
 -- AUTO_INCREMENT for table `user`
 --
 ALTER TABLE `user`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- Constraints for dumped tables
